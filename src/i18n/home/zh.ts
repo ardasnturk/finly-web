@@ -192,12 +192,12 @@ export const zh: HomeDictionary = {
   privacy: {
     eyebrow: "隐私优先",
     title: "你的银行短信，从不离开你的 iPhone。",
-    text: "短信、账单和截图都在你的设备上读取。Finly 没有存放你数据的服务器，没有分析，没有广告，也从不要求你登录银行。",
+    text: "短信、账单和截图都在你的设备上读取。Finly 没有存放你数据的服务器，没有广告，只发送可关闭的匿名功能使用次数，也从不要求你登录银行。",
     points: [
       { title: "设备端处理", text: "短信、账单和小票都在你的 iPhone 上处理，而不是在云端。" },
       { title: "不连接银行", text: "无需密码，没有第三方聚合服务。记录什么由你决定。" },
       { title: "你自己的 iCloud", text: "可选的同步使用你的私有 iCloud 数据库，只有你的设备可以读取。" },
-      { title: "未收集数据", text: "这是 Finly 在 Apple 隐私标签上的说明。永不跟踪，永无广告。" },
+      { title: "数据不与你关联", text: "只有匿名使用次数，绝不包含你的记录。永不跟踪，永无广告。" },
     ],
     link: "阅读隐私政策",
     diagramPhone: "你的 iPhone",

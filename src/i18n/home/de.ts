@@ -192,12 +192,12 @@ export const de: HomeDictionary = {
   privacy: {
     eyebrow: "Datenschutz zuerst",
     title: "Deine Banknachrichten bleiben auf deinem iPhone.",
-    text: "Nachrichten, Auszüge und Screenshots werden auf deinem Gerät gelesen. Finly hat keinen Server für deine Daten, keine Analyse und keine Werbung – und fragt nie nach deinem Bank-Login.",
+    text: "Nachrichten, Auszüge und Screenshots werden auf deinem Gerät gelesen. Finly hat keinen Server für deine Daten und keine Werbung, sendet nur anonyme Funktionszahlen, die du abschalten kannst, und fragt nie nach deinem Bank-Login.",
     points: [
       { title: "Auf dem Gerät gelesen", text: "SMS, Auszüge und Belege werden auf deinem iPhone verarbeitet, nicht in der Cloud." },
       { title: "Keine Bankverbindung", text: "Keine Passwörter, keine Drittanbieter-Aggregatoren. Du entscheidest, was reinkommt." },
       { title: "Deine eigene iCloud", text: "Der optionale Sync nutzt deine private iCloud-Datenbank. Nur deine Geräte können sie lesen." },
-      { title: "Keine Daten erfasst", text: "Apples Datenschutzangabe für Finly. Kein Tracking, keine Werbung, niemals." },
+      { title: "Nicht mit dir verknüpft", text: "Nur anonyme Nutzungszahlen, nie deine Einträge. Kein Tracking, keine Werbung, niemals." },
     ],
     link: "Datenschutzerklärung lesen",
     diagramPhone: "Dein iPhone",

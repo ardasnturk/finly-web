@@ -192,12 +192,12 @@ export const en: HomeDictionary = {
   privacy: {
     eyebrow: "Privacy first",
     title: "Your bank messages never leave your iPhone.",
-    text: "Messages, statements and screenshots are read on your device. Finly has no server for your data, no analytics and no ads — and it never asks for your bank login.",
+    text: "Messages, statements and screenshots are read on your device. Finly has no server for your data and no ads, sends only anonymous feature counts you can turn off, and never asks for your bank login.",
     points: [
       { title: "Read on device", text: "SMS, statements and receipts are processed on your iPhone, not in the cloud." },
       { title: "No bank connection", text: "No passwords, no third-party aggregators. You decide what goes in." },
       { title: "Your own iCloud", text: "Optional sync uses your private iCloud database. Only your devices can read it." },
-      { title: "Data Not Collected", text: "Apple's privacy label for Finly. No tracking, no ads, ever." },
+      { title: "Data Not Linked to You", text: "Only anonymous usage counts, never your entries. No tracking, no ads, ever." },
     ],
     link: "Read the privacy policy",
     diagramPhone: "Your iPhone",

@@ -192,12 +192,12 @@ export const it: HomeDictionary = {
   privacy: {
     eyebrow: "Privacy prima di tutto",
     title: "I messaggi della banca restano sul tuo iPhone.",
-    text: "Messaggi, estratti conto e screenshot vengono letti sul tuo dispositivo. Finly non ha server per i tuoi dati, né analisi, né pubblicità, e non ti chiede mai le credenziali della banca.",
+    text: "Messaggi, estratti conto e screenshot vengono letti sul tuo dispositivo. Finly non ha server per i tuoi dati né pubblicità, invia solo conteggi anonimi delle funzioni che puoi disattivare e non ti chiede mai le credenziali della banca.",
     points: [
       { title: "Letto sul dispositivo", text: "SMS, estratti conto e scontrini vengono elaborati sul tuo iPhone, non nel cloud." },
       { title: "Nessun collegamento alla banca", text: "Niente password, niente aggregatori di terze parti. Decidi tu cosa entra." },
       { title: "Il tuo iCloud", text: "La sincronizzazione facoltativa usa il tuo database iCloud privato. Solo i tuoi dispositivi possono leggerlo." },
-      { title: "Dati non raccolti", text: "L'etichetta privacy di Apple per Finly. Nessun tracciamento, nessuna pubblicità, mai." },
+      { title: "Dati non collegati a te", text: "Solo conteggi d'uso anonimi, mai le tue voci. Nessun tracciamento, nessuna pubblicità, mai." },
     ],
     link: "Leggi l'informativa sulla privacy",
     diagramPhone: "Il tuo iPhone",

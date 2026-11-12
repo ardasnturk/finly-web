@@ -192,12 +192,12 @@ export const tr: HomeDictionary = {
   privacy: {
     eyebrow: "Önce gizlilik",
     title: "Banka mesajların iPhone'undan çıkmaz.",
-    text: "Mesajlar, ekstreler ve ekran görüntüleri cihazında okunur. Finly'nin verilerini tutan bir sunucusu, analitiği ya da reklamı yok — ve senden asla banka şifreni istemez.",
+    text: "Mesajlar, ekstreler ve ekran görüntüleri cihazında okunur. Finly'nin verilerini tutan bir sunucusu ya da reklamı yok; yalnızca kapatabileceğin anonim özellik sayıları gönderir ve senden asla banka şifreni istemez.",
     points: [
       { title: "Cihazında okunur", text: "SMS, ekstre ve fişler bulutta değil, iPhone'unda işlenir." },
       { title: "Banka bağlantısı yok", text: "Şifre yok, aracı servis yok. Neyin gireceğine sen karar verirsin." },
       { title: "Kendi iCloud'un", text: "İsteğe bağlı eşitleme özel iCloud veritabanını kullanır. Sadece senin cihazların okuyabilir." },
-      { title: "Veri Toplanmaz", text: "Apple'ın Finly için gizlilik etiketi. İzleme yok, reklam yok." },
+      { title: "Kimliğine bağlı veri yok", text: "Yalnızca anonim kullanım sayıları, kayıtların asla. İzleme yok, reklam yok." },
     ],
     link: "Gizlilik politikasını oku",
     diagramPhone: "iPhone'un",
