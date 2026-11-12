@@ -1,104 +1,23 @@
-import type { Dictionary } from "./types";
+import type { BaseDictionary } from "./types";
 
-export const tr: Dictionary = {
+export const tr: BaseDictionary = {
   meta: {
-    title: "Finly – iPhone ve Apple Watch için Bütçe ve Harcama Takibi",
+    title: "Finly – iPhone ve Apple Watch için Harcama Takibi ve Bütçe",
     description:
-      "Harcamanı saniyeler içinde kaydet, bütçende kal, verilerin sende kalsın. Hesap yok, banka girişi yok, reklam yok. iPhone ve Apple Watch için Finly.",
+      "“kahve 85” yaz, banka SMS'ini yapıştır ya da ekstreni yükle: Finly hepsini iPhone'unda kaydeder. Bütçe, limitler, raporlar ve abonelikler. Banka girişi yok, reklam yok.",
   },
-  nav: { features: "Özellikler", watch: "Apple Watch", pro: "Pro", faq: "SSS", download: "İndir", language: "Dil" },
-  hero: {
-    eyebrow: "Yeni: Apple Watch destekli Finly 2",
-    title: "Paranın nereye gittiğini bil,",
-    highlight: "saniyeler içinde.",
-    subtitle:
-      "“kahve 85” yaz, bitti. Finly kategorisini bulur, bütçende kalmana yardım eder ve abonelikler yenilenmeden önce hatırlatır — hepsi iPhone'unda, hesap açmadan.",
-    badges: ["Hesap yok", "Banka girişi yok", "Reklam yok"],
-    screenshotAlt: "Bugünkü harcamayı ve bütçeyi gösteren Finly ana ekranı",
+  nav: {
+    features: "Özellikler",
+    automation: "Otomasyon",
+    privacy: "Gizlilik",
+    pro: "Pro",
+    faq: "SSS",
+    download: "İndir",
+    language: "Dil",
+    menu: "Menü",
+    skip: "İçeriğe geç",
   },
   appStore: { small: "Hemen indir", large: "App Store" },
-  trust: [
-    { title: "Veri Toplanmaz", text: "Apple'ın Finly için gizlilik etiketi." },
-    { title: "Çevrimdışı çalışır", text: "Her şey cihazında durur." },
-    { title: "Face ID kilidi", text: "Rakamların sadece sana ait." },
-    { title: "7 dil", text: "Her para birimi doğru biçimde." },
-  ],
-  features: {
-    title: "İhtiyacın olan her şey. Fazlası değil.",
-    subtitle: "iPhone için SwiftUI ile yerel olarak geliştirildi — hızlı, erişilebilir ve iOS'a tam uyumlu.",
-    items: [
-      { title: "Tek satırda hızlı ekleme", text: "“öğle yemeği 250” ya da “maaş 45000” yaz. Finly tutarı senin biçiminde okur, kategoriyi geçmişinden seçer." },
-      { title: "Maaş dönemine uyan bütçe", text: "İstediğin günden başlayan aylık, haftalık, iki haftalık ya da özel dönem. Bugün ne kadar harcayabileceğini gör." },
-      { title: "Abonelikler ve taksitler", text: "Yenilemeleri, taksit planlarını ve düzenli kayıtları tek yerde takip et; zamanı gelmeden hatırlatma al." },
-      { title: "Anlaşılır analizler", text: "Aylık grafikler, kategoriler ve alt kategoriler, gerçekten neyin değiştiğini gösteren trendler." },
-      { title: "Widget, Siri ve Kestirmeler", text: "Ana ekrandan, kilit ekranından, Denetim Merkezi'nden, Eylem Düğmesi'nden ekle ya da Siri'ye söyle." },
-      { title: "Birikim hedefleri", text: "Hedef ve tarih belirle, para ekledikçe ilerlemeni izle." },
-      { title: "Aile paylaşımı", text: "Seçtiğin kayıtları ve hedefleri iCloud üzerinden ailenle paylaş — ek hesap gerekmez." },
-      { title: "Verilerin taşınabilir", text: "İstediğin zaman CSV veya JSON olarak dışa aktar. Verilerin asla kilitli kalmaz." },
-    ],
-  },
-  watch: {
-    eyebrow: "Apple Watch",
-    title: "Unutmadan kaydet.",
-    text: "Bileğini kaldır, tutarı gir, kategoriyi seç — bu kadar. Harcama doğrudan iPhone'una gider; iPhone bir süre yakında olmasa bile.",
-    points: [
-      "Ondalık ayırıcını bilen büyük, kolay tuş takımı",
-      "En çok kullandığın kategoriler tek dokunuş uzağında",
-      "Bugünkü harcama ve kalan bütçe saat kadranında",
-      "Çevrimdışı çalışır, iPhone yakına gelince eşitlenir",
-    ],
-  },
-  privacy: {
-    eyebrow: "Önce gizlilik",
-    title: "Finansların başkasını ilgilendirmez.",
-    text: "Finly'nin verilerini saklayan sunucusu yok, analitik yok, reklam yok. Geliştirici kayıtlarını asla görmez.",
-    points: [
-      { title: "Cihazında", text: "Kayıtlar, bütçeler ve hedefler iPhone'unda saklanır." },
-      { title: "İstersen senin iCloud'unda", text: "İsteğe bağlı eşitleme, özel iCloud veritabanını kullanır. Sadece senin cihazların okuyabilir." },
-      { title: "Cihaz üzerinde zekâ", text: "Fiş tarama ve akıllı kategoriler bulutta değil, iPhone'unda çalışır." },
-      { title: "Şifreli yedekler", text: "Yedek dosyalarını AES-256 şifrelemeyle parola korumalı yap." },
-    ],
-    link: "Gizlilik politikasını oku",
-  },
-  pro: {
-    eyebrow: "Finly Pro",
-    title: "Ücretsiz kullan. Daha fazlası için Pro.",
-    subtitle: "Paranı takip etmek için gereken her şey sonsuza dek ücretsiz. Pro güçlü özellikler ekler — her abonelikte ücretsiz deneme ile.",
-    freeTitle: "Ücretsiz",
-    free: [
-      "Sınırsız kayıt ve kategori",
-      "Bütçeler, hedefler ve düzenli kayıtlar",
-      "Abonelikler ve taksitler",
-      "Widget'lar, Siri ve Apple Watch",
-      "Grafikler ve CSV / JSON dışa aktarma",
-      "Face ID kilidi ve aile paylaşımı",
-    ],
-    proTitle: "Pro",
-    proItems: [
-      "Harcama içgörüleri ve kategori trendleri",
-      "Güncel kurlarla çoklu para birimi",
-      "Fiş tarama",
-      "Apple Cüzdan'dan otomatik kayıt",
-      "Cihazların arasında iCloud eşitleme",
-      "Parola korumalı yedekler",
-      "Cihaz üzerinde asistan ve akıllı kategoriler",
-    ],
-    note: "Ücretsiz denemeli aylık, 3 aylık veya yıllık abonelik ya da tek seferlik ömür boyu satın alma. Fiyatlar App Store'da kendi para biriminle gösterilir.",
-  },
-  faq: {
-    title: "Sıkça sorulan sorular",
-    items: [
-      { q: "Finly ücretsiz mi?", a: "Evet. Kayıt ekleme, bütçeler, hedefler, abonelikler, widget'lar, Apple Watch ve dışa aktarma sınırsız ve ücretsizdir. Finly Pro isteğe bağlıdır; içgörüler, çoklu para birimi, fiş tarama, iCloud eşitleme ve daha fazlasını ekler." },
-      { q: "Hesap açmam veya bankamı bağlamam gerekiyor mu?", a: "Hayır. Finly hesapsız çalışır ve asla banka bilgisi istemez. Kayıtlarını kendin eklersin — tek satır metinle, widget'la, Siri ile ya da Apple Watch'unla hızlıca." },
-      { q: "Verilerim nerede saklanıyor?", a: "iPhone'unda. iCloud eşitlemeyi açarsan sadece senin cihazlarının okuyabildiği özel iCloud veritabanında da saklanır. Geliştiricinin verilerine erişimi yoktur." },
-      { q: "Finly Apple Watch ile çalışıyor mu?", a: "Evet. Finly'yi iPhone'una kurduğunda saat uygulaması da kullanılabilir. Bileğinden harcama ekleyebilir ve Finly'yi saat kadranına ekleyebilirsin." },
-      { q: "Birden fazla para birimi kullanabilir miyim?", a: "Finly Pro ile desteklenen her para biriminde kayıt ekleyebilirsin. Finly bunları Avrupa Merkez Bankası'nın günlük kurlarıyla ya da senin belirlediğin kurla ana para birimine çevirir." },
-      { q: "Aboneliğimi nasıl iptal ederim?", a: "Abonelikleri Apple yönetir. iPhone'unda Ayarlar › adın › Abonelikler'i aç ya da Finly ayarlarında “Aboneliği yönet”e dokun. Yenileme tarihinden en az 24 saat önce iptal et." },
-      { q: "Finly'yi 2. sürümden önce kullanıyordum. Verilerime ne olacak?", a: "Mevcut kayıtların, kategorilerin ve hedeflerin uygulamayı ilk açtığında otomatik olarak yeni uygulamaya taşınır." },
-      { q: "Size nasıl ulaşabilirim?", a: "support@ardasnturk.com adresine yaz. Her mesajı okuyoruz." },
-    ],
-  },
-  cta: { title: "Bir dakikadan kısa sürede başla.", text: "Finly'yi indir, para birimini seç ve ilk harcamanı ekle." },
   footer: {
     tagline: "iPhone ve Apple Watch için sade ve gizli bütçe takibi.",
     product: "Ürün",

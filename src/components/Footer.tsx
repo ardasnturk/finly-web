@@ -1,4 +1,5 @@
 import { SUPPORT_EMAIL } from "../config";
+import { AppStoreButton } from "./AppStoreButton";
 import { useLanguage } from "../i18n";
 
 export function Footer() {
@@ -13,12 +14,17 @@ export function Footer() {
             <span className="text-lg font-bold">Finly</span>
           </a>
           <p className="mt-4 max-w-sm text-sm text-gray-600 dark:text-gray-400">{t.footer.tagline}</p>
+          <div className="mt-6">
+            <AppStoreButton />
+          </div>
         </div>
         <div>
           <h3 className="text-sm font-semibold">{t.footer.product}</h3>
           <ul className="mt-4 space-y-2 text-sm text-gray-600 dark:text-gray-400">
             <li><a className="hover:text-brand" href="/#features">{t.nav.features}</a></li>
+            <li><a className="hover:text-brand" href="/#automation">{t.nav.automation}</a></li>
             <li><a className="hover:text-brand" href="/#pro">{t.nav.pro}</a></li>
+            <li><a className="hover:text-brand" href="/#faq">{t.nav.faq}</a></li>
             <li><a className="hover:text-brand" href="/support/">{t.footer.support}</a></li>
           </ul>
         </div>
@@ -27,7 +33,7 @@ export function Footer() {
           <ul className="mt-4 space-y-2 text-sm text-gray-600 dark:text-gray-400">
             <li><a className="hover:text-brand" href="/privacy/">{t.footer.privacy}</a></li>
             <li><a className="hover:text-brand" href="/terms/">{t.footer.terms}</a></li>
-            <li><a className="hover:text-brand" href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a></li>
+            <li><a className="break-all hover:text-brand" href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a></li>
           </ul>
         </div>
       </div>

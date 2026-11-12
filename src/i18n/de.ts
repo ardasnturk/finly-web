@@ -1,104 +1,23 @@
-import type { Dictionary } from "./types";
+import type { BaseDictionary } from "./types";
 
-export const de: Dictionary = {
+export const de: BaseDictionary = {
   meta: {
-    title: "Finly – Budget- und Ausgaben-Tracker für iPhone und Apple Watch",
+    title: "Finly – Ausgaben-Tracker und Budget für iPhone und Apple Watch",
     description:
-      "Ausgaben in Sekunden erfassen, im Budget bleiben, Daten privat halten. Kein Konto, kein Bank-Login, keine Werbung. Finly für iPhone und Apple Watch.",
+      "„Kaffee 4,50“ tippen, Bank-SMS einfügen oder Kontoauszug importieren: Finly erfasst alles auf deinem iPhone. Budgets, Limits, Berichte und Abos. Kein Bank-Login, keine Werbung.",
   },
-  nav: { features: "Funktionen", watch: "Apple Watch", pro: "Pro", faq: "FAQ", download: "Laden", language: "Sprache" },
-  hero: {
-    eyebrow: "Neu: Finly 2 mit Apple Watch",
-    title: "Wissen, wohin dein Geld geht –",
-    highlight: "in Sekunden.",
-    subtitle:
-      "Tippe „Kaffee 3,50“ und fertig. Finly ordnet es ein, hält dich im Budget und erinnert dich, bevor sich Abos verlängern – alles auf deinem iPhone, ohne Konto.",
-    badges: ["Kein Konto", "Kein Bank-Login", "Keine Werbung"],
-    screenshotAlt: "Finly-Startbildschirm mit den heutigen Ausgaben und dem Budget",
+  nav: {
+    features: "Funktionen",
+    automation: "Automatik",
+    privacy: "Datenschutz",
+    pro: "Pro",
+    faq: "FAQ",
+    download: "Laden",
+    language: "Sprache",
+    menu: "Menü",
+    skip: "Zum Inhalt springen",
   },
   appStore: { small: "Laden im", large: "App Store" },
-  trust: [
-    { title: "Keine Daten erfasst", text: "Apples Datenschutz-Label für Finly." },
-    { title: "Funktioniert offline", text: "Alles bleibt auf deinem Gerät." },
-    { title: "Face ID-Sperre", text: "Deine Zahlen gehören dir." },
-    { title: "7 Sprachen", text: "Jedes Währungsformat korrekt." },
-  ],
-  features: {
-    title: "Alles, was du brauchst. Nichts, was du nicht brauchst.",
-    subtitle: "Nativ für das iPhone mit SwiftUI entwickelt – schnell, barrierefrei und zu Hause in iOS.",
-    items: [
-      { title: "Schnelleingabe in einer Zeile", text: "Schreib „Mittagessen 12,90“ oder „Gehalt 3200“. Finly liest den Betrag in deinem Format und wählt die Kategorie aus deinem Verlauf." },
-      { title: "Budgets passend zum Gehalt", text: "Monatlich ab beliebigem Tag, wöchentlich, zweiwöchentlich oder individuell. Sieh, was du heute noch ausgeben kannst." },
-      { title: "Abos & Ratenzahlungen", text: "Verlängerungen, Ratenpläne und wiederkehrende Einträge an einem Ort – mit Erinnerung vor der Fälligkeit." },
-      { title: "Klare Auswertungen", text: "Monatsdiagramme, Kategorien und Unterkategorien sowie Trends, die zeigen, was sich wirklich verändert hat." },
-      { title: "Widgets, Siri & Kurzbefehle", text: "Hinzufügen vom Home- und Sperrbildschirm, aus dem Kontrollzentrum, per Aktionstaste oder einfach mit Siri." },
-      { title: "Sparziele", text: "Ziel und Datum festlegen, Beträge hinzufügen und den Fortschritt wachsen sehen." },
-      { title: "Familienfreigabe", text: "Ausgewählte Einträge und Ziele über iCloud mit deiner Familie teilen – ohne zusätzliches Konto." },
-      { title: "Deine Daten, mitnehmbar", text: "Jederzeit als CSV oder JSON exportieren. Deine Daten sind nie eingesperrt." },
-    ],
-  },
-  watch: {
-    eyebrow: "Apple Watch",
-    title: "Erfassen, bevor du es vergisst.",
-    text: "Handgelenk heben, Betrag tippen, Kategorie wählen – fertig. Die Ausgabe landet direkt auf deinem iPhone, auch wenn es eine Weile außer Reichweite ist.",
-    points: [
-      "Große, einfache Tastatur mit deinem Dezimaltrennzeichen",
-      "Deine meistgenutzten Kategorien, einen Tipp entfernt",
-      "Heutige Ausgaben und was übrig ist direkt auf dem Zifferblatt",
-      "Funktioniert offline und synchronisiert, sobald das iPhone zurück ist",
-    ],
-  },
-  privacy: {
-    eyebrow: "Datenschutz zuerst",
-    title: "Deine Finanzen gehen niemanden etwas an.",
-    text: "Finly hat keine Server, die deine Daten speichern, keine Analyse und keine Werbung. Der Entwickler sieht deine Einträge nie.",
-    points: [
-      { title: "Auf deinem Gerät", text: "Einträge, Budgets und Ziele werden auf deinem iPhone gespeichert." },
-      { title: "In deiner iCloud, wenn du willst", text: "Die optionale Synchronisierung nutzt deine private iCloud-Datenbank. Nur deine Geräte können sie lesen." },
-      { title: "Intelligenz auf dem Gerät", text: "Belegscan und smarte Kategorien laufen auf deinem iPhone, nicht in der Cloud." },
-      { title: "Verschlüsselte Backups", text: "Schütze Backup-Dateien mit einem Passwort und AES-256-Verschlüsselung." },
-    ],
-    link: "Datenschutzerklärung lesen",
-  },
-  pro: {
-    eyebrow: "Finly Pro",
-    title: "Kostenlos nutzbar. Pro, wenn du mehr willst.",
-    subtitle: "Alles, was du zum Erfassen deiner Finanzen brauchst, ist dauerhaft kostenlos. Pro bringt Power-Funktionen – mit Gratis-Testphase bei jedem Abo.",
-    freeTitle: "Kostenlos",
-    free: [
-      "Unbegrenzte Einträge und Kategorien",
-      "Budgets, Ziele und wiederkehrende Einträge",
-      "Abos & Ratenzahlungen",
-      "Widgets, Siri und Apple Watch",
-      "Diagramme und CSV-/JSON-Export",
-      "Face ID-Sperre und Familienfreigabe",
-    ],
-    proTitle: "Pro",
-    proItems: [
-      "Ausgaben-Einblicke und Kategorietrends",
-      "Mehrere Währungen mit aktuellen Wechselkursen",
-      "Belege scannen",
-      "Automatische Erfassung aus Apple Wallet",
-      "iCloud-Sync zwischen deinen Geräten",
-      "Passwortgeschützte Backups",
-      "Assistent und smarte Kategorien auf dem Gerät",
-    ],
-    note: "Monatlich, vierteljährlich oder jährlich mit Gratis-Testphase oder als einmaliger Lifetime-Kauf. Preise siehst du im App Store in deiner Währung.",
-  },
-  faq: {
-    title: "Häufige Fragen",
-    items: [
-      { q: "Ist Finly kostenlos?", a: "Ja. Einträge, Budgets, Ziele, Abos, Widgets, Apple Watch und Export sind kostenlos und unbegrenzt. Finly Pro ist optional und bietet Einblicke, mehrere Währungen, Belegscan, iCloud-Sync und mehr." },
-      { q: "Brauche ich ein Konto oder muss ich meine Bank verbinden?", a: "Nein. Finly funktioniert ohne Konto und fragt nie nach Bankzugangsdaten. Du erfasst Einträge selbst – schnell mit einer Textzeile, einem Widget, Siri oder deiner Apple Watch." },
-      { q: "Wo werden meine Daten gespeichert?", a: "Auf deinem iPhone. Mit iCloud-Sync zusätzlich in deiner privaten iCloud-Datenbank, die nur deine Geräte lesen können. Der Entwickler hat keinen Zugriff." },
-      { q: "Funktioniert Finly mit der Apple Watch?", a: "Ja. Installiere Finly auf deinem iPhone, dann ist auch die Watch-App verfügbar. Du kannst Ausgaben am Handgelenk erfassen und Finly zum Zifferblatt hinzufügen." },
-      { q: "Kann ich mehrere Währungen nutzen?", a: "Mit Finly Pro kannst du Einträge in jeder unterstützten Währung erfassen. Finly rechnet sie mit den täglichen Kursen der Europäischen Zentralbank oder mit deinem eigenen Kurs in deine Hauptwährung um." },
-      { q: "Wie kündige ich ein Abo?", a: "Abos werden von Apple verwaltet. Öffne auf dem iPhone Einstellungen › dein Name › Abonnements oder tippe in Finlys Einstellungen auf „Abo verwalten“. Kündige mindestens 24 Stunden vor der Verlängerung." },
-      { q: "Ich habe Finly vor Version 2 genutzt. Was passiert mit meinen Daten?", a: "Deine bisherigen Einträge, Kategorien und Ziele werden beim ersten Öffnen automatisch in die neue App übernommen." },
-      { q: "Wie erreiche ich euch?", a: "Schreib an support@ardasnturk.com. Wir lesen jede Nachricht." },
-    ],
-  },
-  cta: { title: "In unter einer Minute startklar.", text: "Lade Finly, wähle deine Währung und erfasse deine erste Ausgabe." },
   footer: {
     tagline: "Der einfache, private Budget-Tracker für iPhone und Apple Watch.",
     product: "Produkt",

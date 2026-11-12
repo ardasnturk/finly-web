@@ -1,102 +1,23 @@
-import type { Dictionary } from "./types";
+import type { BaseDictionary } from "./types";
 
-export const zh: Dictionary = {
+export const zh: BaseDictionary = {
   meta: {
-    title: "Finly – 适用于 iPhone 和 Apple Watch 的预算与记账应用",
-    description: "几秒钟记一笔账，守住预算，数据只属于你。无需账户，无需登录银行，没有广告。适用于 iPhone 和 Apple Watch 的 Finly。",
+    title: "Finly – 适用于 iPhone 和 Apple Watch 的记账与预算应用",
+    description:
+      "输入“咖啡 28”、粘贴银行短信或导入账单：Finly 在你的 iPhone 上完成记录。预算、限额、报告和订阅一应俱全。无需登录银行，没有广告。",
   },
-  nav: { features: "功能", watch: "Apple Watch", pro: "Pro", faq: "常见问题", download: "下载", language: "语言" },
-  hero: {
-    eyebrow: "全新：支持 Apple Watch 的 Finly 2",
-    title: "清楚知道钱花在哪里，",
-    highlight: "只需几秒。",
-    subtitle: "输入“咖啡 25”就完成了。Finly 自动归类，帮你守住预算，并在订阅续费前提醒你——一切都在你的 iPhone 上完成，无需账户。",
-    badges: ["无需账户", "无需登录银行", "没有广告"],
-    screenshotAlt: "显示今日支出和预算的 Finly 主屏幕",
+  nav: {
+    features: "功能",
+    automation: "自动化",
+    privacy: "隐私",
+    pro: "Pro",
+    faq: "常见问题",
+    download: "下载",
+    language: "语言",
+    menu: "菜单",
+    skip: "跳到正文",
   },
   appStore: { small: "下载于", large: "App Store" },
-  trust: [
-    { title: "不收集数据", text: "Apple 为 Finly 标注的隐私标签。" },
-    { title: "离线可用", text: "所有数据都保存在你的设备上。" },
-    { title: "面容 ID 锁定", text: "你的数字只属于你。" },
-    { title: "7 种语言", text: "每种货币格式都准确无误。" },
-  ],
-  features: {
-    title: "该有的都有，不必要的都没有。",
-    subtitle: "使用 SwiftUI 为 iPhone 原生打造——快速、无障碍，与 iOS 浑然一体。",
-    items: [
-      { title: "一行快速记账", text: "输入“午饭 35”或“工资 12000”。Finly 按你的格式识别金额，并根据历史记录选择类别。" },
-      { title: "贴合发薪周期的预算", text: "可从任意一天开始按月、按周、每两周或自定义周期。随时查看今天还能花多少。" },
-      { title: "订阅与分期", text: "在一处管理续费、分期付款和周期性记录，到期前收到提醒。" },
-      { title: "清晰的分析", text: "月度图表、类别与子类别，以及展示真正变化的趋势。" },
-      { title: "小组件、Siri 与快捷指令", text: "从主屏幕、锁定屏幕、控制中心、操作按钮添加，或直接告诉 Siri。" },
-      { title: "储蓄目标", text: "设定目标金额和日期，随时存入，看着进度不断增长。" },
-      { title: "家人共享", text: "通过 iCloud 与家人共享你选择的记录和目标——无需额外账户。" },
-      { title: "数据随时带走", text: "随时导出为 CSV 或 JSON。你的数据永远不会被锁住。" },
-    ],
-  },
-  watch: {
-    eyebrow: "Apple Watch",
-    title: "趁还没忘，马上记下。",
-    text: "抬起手腕，输入金额，选择类别——完成。即使 iPhone 暂时不在身边，这笔支出也会送达你的 iPhone。",
-    points: [
-      "大而易按的键盘，支持你的小数点格式",
-      "最常用的类别，一点即达",
-      "今日支出与剩余额度直接显示在表盘上",
-      "离线可用，iPhone 回到身边后自动同步",
-    ],
-  },
-  privacy: {
-    eyebrow: "隐私优先",
-    title: "你的财务，与他人无关。",
-    text: "Finly 没有存储你数据的服务器，没有分析，也没有广告。开发者永远看不到你的记录。",
-    points: [
-      { title: "保存在你的设备上", text: "记录、预算和目标都保存在你的 iPhone 上。" },
-      { title: "需要时保存在你的 iCloud", text: "可选的同步使用你的私有 iCloud 数据库，只有你的设备可以读取。" },
-      { title: "设备端智能", text: "小票扫描和智能分类在你的 iPhone 上运行，而不是在云端。" },
-      { title: "加密备份", text: "使用 AES-256 加密和密码保护你的备份文件。" },
-    ],
-    link: "阅读隐私政策",
-  },
-  pro: {
-    eyebrow: "Finly Pro",
-    title: "免费使用。想要更多时选择 Pro。",
-    subtitle: "记账所需的一切永久免费。Pro 带来更强大的功能——每种订阅都提供免费试用。",
-    freeTitle: "免费",
-    free: [
-      "不限数量的记录和类别",
-      "预算、目标和周期性记录",
-      "订阅与分期",
-      "小组件、Siri 和 Apple Watch",
-      "图表及 CSV / JSON 导出",
-      "面容 ID 锁定和家人共享",
-    ],
-    proTitle: "Pro",
-    proItems: [
-      "支出洞察与类别趋势",
-      "使用实时汇率的多币种支持",
-      "小票扫描",
-      "从 Apple 钱包自动记账",
-      "跨设备 iCloud 同步",
-      "密码保护的备份",
-      "设备端助手与智能分类",
-    ],
-    note: "按月、按季或按年订阅并享免费试用，或一次性买断终身使用。价格以你所在地区的货币显示在 App Store 中。",
-  },
-  faq: {
-    title: "常见问题",
-    items: [
-      { q: "Finly 免费吗？", a: "是的。记账、预算、目标、订阅、小组件、Apple Watch 和导出均免费且不限量。Finly Pro 为可选项，提供洞察、多币种、小票扫描、iCloud 同步等功能。" },
-      { q: "需要注册账户或绑定银行吗？", a: "不需要。Finly 无需任何账户，也从不索取银行登录信息。你可以通过一行文字、小组件、Siri 或 Apple Watch 快速记账。" },
-      { q: "我的数据存储在哪里？", a: "存储在你的 iPhone 上。如果开启 iCloud 同步，还会存储在只有你的设备能读取的私有 iCloud 数据库中。开发者无法访问你的数据。" },
-      { q: "Finly 支持 Apple Watch 吗？", a: "支持。在 iPhone 上安装 Finly 后即可使用手表应用。你可以在手腕上添加支出，也可以把 Finly 添加到表盘。" },
-      { q: "可以使用多种货币吗？", a: "使用 Finly Pro 可以用任何支持的货币记账。Finly 会按欧洲中央银行的每日汇率或你设定的汇率换算为主货币。" },
-      { q: "如何取消订阅？", a: "订阅由 Apple 管理。在 iPhone 上打开“设置”›“你的姓名”›“订阅”，或在 Finly 设置中轻点“管理订阅”。请在续订日期前至少 24 小时取消。" },
-      { q: "我在第 2 版之前就在用 Finly，我的数据会怎样？", a: "首次打开新版应用时，你现有的记录、类别和目标会自动迁移。" },
-      { q: "如何联系你们？", a: "请发邮件至 support@ardasnturk.com。我们会阅读每一封来信。" },
-    ],
-  },
-  cta: { title: "一分钟内即可开始。", text: "下载 Finly，选择货币，记下你的第一笔支出。" },
   footer: {
     tagline: "适用于 iPhone 和 Apple Watch 的简单、私密的记账应用。",
     product: "产品",

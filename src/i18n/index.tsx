@@ -7,10 +7,25 @@ import { it } from "./it";
 import { es } from "./es";
 import { ja } from "./ja";
 import { zh } from "./zh";
+import { en as homeEn } from "./home/en";
+import { tr as homeTr } from "./home/tr";
+import { de as homeDe } from "./home/de";
+import { it as homeIt } from "./home/it";
+import { es as homeEs } from "./home/es";
+import { ja as homeJa } from "./home/ja";
+import { zh as homeZh } from "./home/zh";
 
 export * from "./types";
 
-const DICTIONARIES: Record<Language, Dictionary> = { en, tr, de, it, es, ja, zh };
+const DICTIONARIES: Record<Language, Dictionary> = {
+  en: { ...en, home: homeEn },
+  tr: { ...tr, home: homeTr },
+  de: { ...de, home: homeDe },
+  it: { ...it, home: homeIt },
+  es: { ...es, home: homeEs },
+  ja: { ...ja, home: homeJa },
+  zh: { ...zh, home: homeZh },
+};
 const STORAGE_KEY = "finly-language";
 const HTML_LANG: Record<Language, string> = { en: "en", tr: "tr", de: "de", it: "it", es: "es", ja: "ja", zh: "zh-Hans" };
 

@@ -23,9 +23,9 @@ function Content({ page }: { page: Page }) {
   }, [page, t]);
 
   return (
-    <div className="min-h-screen bg-white text-gray-950 dark:bg-gray-950 dark:text-white">
+    <div className="min-h-screen overflow-x-clip">
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-gray-950">
-        Skip to content
+        {t.nav.skip}
       </a>
       <Header />
       <main id="main">
