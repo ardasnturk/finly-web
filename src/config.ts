@@ -1,6 +1,6 @@
 export const APP_STORE_URL = "https://apps.apple.com/app/id6747941491";
 export const SUPPORT_EMAIL = "support@ardasnturk.com";
-export const SITE_URL = "https://finly.ardasnturk.com";
+export const SITE_URL = "https://kumbi.ardasnturk.com";
 
 /**
  * Screenshot slots used on the landing page.

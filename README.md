@@ -4,7 +4,7 @@ Landing page, privacy policy, terms of use and support page for the Finly app
 (iPhone and Apple Watch), in English, Turkish, German, Italian, Spanish, Japanese
 and Simplified Chinese.
 
-Live at **https://finly.ardasnturk.com**
+Live at **https://kumbi.ardasnturk.com**
 
 - `/` – landing page
 - `/privacy/` – privacy policy (linked from the app and App Store Connect)
