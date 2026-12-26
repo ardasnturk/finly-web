@@ -28,7 +28,7 @@ export const tr: BaseDictionary = {
     rights: "Tüm hakları saklıdır.",
   },
   legal: {
-    updated: "Son güncelleme: 12 Kasım 2026",
+    updated: "Son güncelleme: 26 Aralık 2026",
     back: "Ana sayfaya dön",
     privacyTitle: "Gizlilik Politikası",
     privacyIntro:
@@ -38,12 +38,13 @@ export const tr: BaseDictionary = {
       { title: "2. Cihazında saklanan veriler", paragraphs: ["Girdiğin her şey iPhone'unda yerel olarak saklanır; Apple Watch uygulamasını kullanırsan iPhone'un ile saatin arasında doğrudan aktarılır. Tüm verileri istediğin zaman uygulamadan ya da uygulamayı silerek silebilirsin."] },
       { title: "3. iCloud eşitleme ve aile paylaşımı (isteğe bağlı)", paragraphs: ["iCloud eşitlemeyi açarsan verilerin Apple'ın sağladığı özel iCloud veritabanında saklanır. Sadece Apple Hesabın ile giriş yapılmış cihazlar okuyabilir; geliştiricinin erişimi yoktur.", "Aile paylaşımını kullanırsan paylaşmayı seçtiğin kayıtlar ve hedefler iCloud'unda saklanır ve davet ettiğin kişiler tarafından görülebilir. Paylaşımı istediğin zaman durdurabilirsin. iCloud için Apple'ın gizlilik politikası geçerlidir."] },
       { title: "4. Döviz kurları", paragraphs: ["Para birimlerini çevirmek için Finly, Avrupa Merkez Bankası kurlarını yayımlayan Frankfurter hizmetinden (api.frankfurter.dev) herkese açık günlük kur tablosunu indirir. İstek seninle veya kayıtlarınla ilgili hiçbir bilgi içermez. Her internet isteğinde olduğu gibi sağlayıcı IP adresini görebilir. Bunu kapatmak için manuel kurlara geçebilirsin."] },
-      { title: "5. Kamera, Face ID ve bildirimler", paragraphs: ["Kamera yalnızca fiş taradığında kullanılır; görüntü cihazında işlenir, saklanmaz ve yüklenmez. Face ID iOS tarafından yönetilir — Finly yalnızca doğrulamanın başarılı olup olmadığını öğrenir. Hatırlatmalar cihazında planlanan yerel bildirimlerdir."] },
-      { title: "6. Cihaz üzerinde zekâ", paragraphs: ["Fiş tanıma, asistan ve kategori önerileri Apple'ın cihaz üzerinde çalışan çerçevelerini kullanır. Verilerin bize veya üçüncü taraf yapay zekâ hizmetlerine gönderilmez.", "Yapıştırdığın, paylaştığın veya bir Kestirmeler otomasyonuyla ilettiğin banka mesajları ve içe aktardığın ekstreler (PDF, CSV, ekran görüntüsü) cihazında okunur. İçerikleri hiçbir zaman yüklenmez."] },
-      { title: "7. Satın almalar", paragraphs: ["Abonelikler ve satın almalar Apple tarafından işlenir. Adını, ödeme bilgilerini veya Apple Hesabı bilgilerini almayız; uygulama yalnızca hangi planın etkin olduğunu öğrenir."] },
-      { title: "8. Yedekler ve dışa aktarma", paragraphs: ["Yedek ve dışa aktarma dosyaları cihazında oluşturulur ve yalnızca senin seçtiğin yere kaydedilir veya paylaşılır. Parola korumalı yedekler AES-256-GCM ile şifrelenir; unutulan bir parolayı kurtaramayız."] },
-      { title: "9. Çocuklar", paragraphs: ["Finly 13 yaşından küçük çocuklara yönelik değildir ve onlardan — ya da başka herhangi birinden — bilerek veri toplamaz."] },
-      { title: "10. Değişiklikler ve iletişim", paragraphs: ["Bu politika değişirse bu sayfayı ve yukarıdaki tarihi güncelleriz. Soruların için support@ardasnturk.com adresine yaz."] },
+      { title: "5. Banka logoları (3.1 sürümünden itibaren)", paragraphs: ["Eklediğin bankanın logosunu göstermek için Finly, resmi Logo.dev hizmetinden (img.logo.dev) yükler. İstek, bankanın herkese açık web adresini içerir; örneğin “garantibbva.com.tr”. IBAN'ın, hesap bilgilerin, tutarlar ve yazdığın adlar asla gönderilmez. Logo.dev ayrıca IP adresini ve isteğin zamanını alır; yani bu IP adresinden o bankanın logosunun istendiğini görebilir.", "Logo.dev, gizlilik politikasına göre istek kayıtlarını 120 gün içinde siler, güvenlik kayıtlarını 400 güne kadar saklar, bunları hizmetini çalıştırmak, korumak ve geliştirmek için kullanır, kişisel verileri satmaz ve verileri ABD'de işleyebilir: https://www.logo.dev/privacy. Logoları istediğin zaman Ayarlar › Görünüm › Banka logoları bölümünden kapatabilirsin; o zaman Finly baş harfleri gösterir ve bu istekleri göndermez."] },
+      { title: "6. Kamera, Face ID ve bildirimler", paragraphs: ["Kamera yalnızca fiş taradığında kullanılır; görüntü cihazında işlenir, saklanmaz ve yüklenmez. Face ID iOS tarafından yönetilir — Finly yalnızca doğrulamanın başarılı olup olmadığını öğrenir. Hatırlatmalar cihazında planlanan yerel bildirimlerdir."] },
+      { title: "7. Cihaz üzerinde zekâ", paragraphs: ["Fiş tanıma, asistan ve kategori önerileri Apple'ın cihaz üzerinde çalışan çerçevelerini kullanır. Verilerin bize veya üçüncü taraf yapay zekâ hizmetlerine gönderilmez.", "Yapıştırdığın, paylaştığın veya bir Kestirmeler otomasyonuyla ilettiğin banka mesajları ve içe aktardığın ekstreler (PDF, CSV, ekran görüntüsü) cihazında okunur. İçerikleri hiçbir zaman yüklenmez."] },
+      { title: "8. Satın almalar", paragraphs: ["Abonelikler ve satın almalar Apple tarafından işlenir. Adını, ödeme bilgilerini veya Apple Hesabı bilgilerini almayız; uygulama yalnızca hangi planın etkin olduğunu öğrenir."] },
+      { title: "9. Yedekler ve dışa aktarma", paragraphs: ["Yedek ve dışa aktarma dosyaları cihazında oluşturulur ve yalnızca senin seçtiğin yere kaydedilir veya paylaşılır. Parola korumalı yedekler AES-256-GCM ile şifrelenir; unutulan bir parolayı kurtaramayız."] },
+      { title: "10. Çocuklar", paragraphs: ["Finly 13 yaşından küçük çocuklara yönelik değildir ve onlardan — ya da başka herhangi birinden — bilerek veri toplamaz."] },
+      { title: "11. Değişiklikler ve iletişim", paragraphs: ["Bu politika değişirse bu sayfayı ve yukarıdaki tarihi güncelleriz. Soruların için support@ardasnturk.com adresine yaz."] },
     ],
     termsTitle: "Kullanım Koşulları",
     termsIntro:
