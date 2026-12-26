@@ -39,6 +39,10 @@ export function Footer() {
       </div>
       <div className="border-t border-gray-200 py-6 text-center text-xs text-gray-500 dark:border-gray-800">
         © {year} Arda Sentürk. {t.footer.rights} Apple, Apple Watch and iPhone are trademarks of Apple Inc.
+        {/* Required by logo.dev's free plan: the app shows bank logos from there. */}
+        <p className="mt-2">
+          <a className="underline hover:text-brand" href="https://logo.dev">Logos provided by Logo.dev</a>
+        </p>
       </div>
     </footer>
   );
