@@ -5,7 +5,7 @@ import { useLanguage } from "../../i18n";
 import { useCountUp, useInView, useStepLoop } from "../../lib/motion";
 import { EntryRow, ProBadge, SectionHeading } from "./shared";
 
-// ms per step. SMS: idle, SMS arrives, Finly notification, tap Expense, recorded.
+// ms per step. SMS: idle, SMS arrives, Kumbi notification, tap Expense, recorded.
 const SMS_STEPS = [900, 1700, 1900, 1100, 3200];
 // Statement: file appears, reading, rows listed, rest.
 const STATEMENT_STEPS = [900, 1900, 4600, 700];
@@ -17,7 +17,7 @@ export function Automation() {
     <section id="automation" className="relative scroll-mt-20 overflow-hidden bg-gray-950 py-24 text-white sm:py-32">
       <div aria-hidden="true" className="pointer-events-none absolute inset-0">
         <div className="animate-blob absolute -top-32 left-[10%] h-[30rem] w-[30rem] rounded-full bg-brand/30 blur-3xl" />
-        <div className="animate-blob absolute bottom-0 right-[5%] h-[26rem] w-[26rem] rounded-full bg-savings/25 blur-3xl [animation-delay:-9s]" />
+        <div className="animate-blob absolute bottom-0 right-[5%] h-[26rem] w-[26rem] rounded-full bg-warning/15 blur-3xl [animation-delay:-9s]" />
         <div className="absolute inset-0 bg-[radial-gradient(rgba(255,255,255,0.08)_1px,transparent_1px)] bg-[size:22px_22px] [mask-image:linear-gradient(to_bottom,transparent,black_20%,black_80%,transparent)]" />
       </div>
       <div className="relative mx-auto max-w-6xl px-4 sm:px-6">
@@ -39,7 +39,7 @@ function StoryCard({ icon, title, text, pro, children }: { icon: IconName; title
   return (
     <article className="flex h-full flex-col rounded-[2rem] bg-white/[0.06] p-6 ring-1 ring-white/10 backdrop-blur sm:p-8">
       <div className="flex items-center gap-3">
-        <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-white/10 text-indigo-200">
+        <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-white/10 text-orange-200">
           <Icon name={icon} />
         </span>
         <ProBadge label={pro} />
@@ -90,7 +90,7 @@ function SmsStory() {
     <StoryCard icon="message" title={s.title} text={s.text} pro={t.home.pro.badge}>
       <Steps steps={s.steps} current={step === 0 ? -1 : stage} />
       <div ref={ref} aria-hidden="true"
-        className="relative mt-6 flex min-h-[23rem] flex-col gap-2.5 overflow-hidden rounded-[1.6rem] bg-gradient-to-br from-indigo-900/80 via-violet-900/60 to-fuchsia-900/50 p-4 ring-1 ring-white/10 sm:p-5">
+        className="relative mt-6 flex min-h-[23rem] flex-col gap-2.5 overflow-hidden rounded-[1.6rem] bg-gradient-to-br from-[#5a1a0a]/80 via-[#4a1408]/60 to-[#3a1020]/50 p-4 ring-1 ring-white/10 sm:p-5">
         <p className="text-center text-4xl font-bold tracking-tight text-white/90">9:41</p>
         <Appear show={step >= 1}>
           <div className="rounded-2xl bg-white/85 p-3 text-gray-950 shadow-lg backdrop-blur dark:bg-gray-800/85 dark:text-white">
@@ -106,7 +106,7 @@ function SmsStory() {
           <div className="rounded-2xl bg-white/90 p-3 text-gray-950 shadow-lg backdrop-blur dark:bg-gray-800/90 dark:text-white">
             <div className="flex items-center gap-2 text-xs">
               <img src="/assets/icon.png" alt="" className="h-5 w-5 rounded-md" />
-              <span className="font-semibold tracking-wide">FINLY</span>
+              <span className="font-semibold tracking-wide">KUMBI</span>
               <span className="ml-auto text-gray-500">{s.now}</span>
             </div>
             <p className="mt-1.5 text-[0.85rem] font-semibold">{s.notificationTitle}</p>
@@ -161,7 +161,7 @@ function StatementStory() {
             <span className="absolute left-1.5 right-2 top-6 h-0.5 rounded bg-gray-300 dark:bg-white/20" />
             <span className="absolute left-1.5 right-4 top-8 h-0.5 rounded bg-gray-300 dark:bg-white/20" />
             <span className="absolute bottom-0 inset-x-0 bg-expense py-0.5 text-center text-[0.5rem] font-bold text-white">PDF</span>
-            {step === 1 && <span className="scan-line absolute inset-x-0 h-0.5 bg-brand shadow-[0_0_12px_2px_rgba(99,102,241,0.7)]" />}
+            {step === 1 && <span className="scan-line absolute inset-x-0 h-0.5 bg-brand shadow-[0_0_12px_2px_rgba(207,47,8,0.7)]" />}
           </div>
           <div className="min-w-0">
             <p className="truncate text-sm font-semibold">{s.fileName}</p>
@@ -181,7 +181,7 @@ function StatementStory() {
         </div>
       </div>
       <p className="mt-5 flex items-start gap-2 text-sm text-gray-300">
-        <Icon name="share" className="mt-0.5 h-4 w-4 shrink-0 text-indigo-300" />
+        <Icon name="share" className="mt-0.5 h-4 w-4 shrink-0 text-orange-300" />
         {s.share}
       </p>
     </StoryCard>

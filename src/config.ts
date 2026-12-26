@@ -20,7 +20,7 @@ export const SCREENS: Record<ScreenSlot, string | null> = {
   /** "Bank messages" tab: the Add from bank message screen. */
   bankMessage: "bankMessage",
   /** "Statements" tab: the Import statement review list. */
-  statement: "statement",
+  statement: null,
   /** "Siri & widgets" tab. */
   shortcuts: null,
   /** Analytics card in "Staying on track". */
@@ -28,7 +28,7 @@ export const SCREENS: Record<ScreenSlot, string | null> = {
   /** Subscriptions card in "Staying on track". */
   subscriptions: "subscriptions",
   /** Apple Watch screen (416 × 496). */
-  watch: "watch",
+  watch: null,
 };
 
 export type ScreenSlot = "home" | "bankMessage" | "statement" | "shortcuts" | "analytics" | "subscriptions" | "watch";

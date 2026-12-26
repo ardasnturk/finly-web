@@ -11,7 +11,7 @@ export function Footer() {
         <div className="md:col-span-2">
           <a href="/" className="flex items-center gap-2.5">
             <img src="/assets/icon.png" alt="" className="h-8 w-8 rounded-[0.6rem]" />
-            <span className="text-lg font-bold">Finly</span>
+            <span className="text-lg font-bold">Kumbi</span>
           </a>
           <p className="mt-4 max-w-sm text-sm text-gray-600 dark:text-gray-400">{t.footer.tagline}</p>
           <div className="mt-6">

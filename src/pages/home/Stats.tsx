@@ -27,7 +27,7 @@ export function Stats() {
   const { t } = useLanguage();
   const [ref, inView] = useInView<HTMLDivElement>({ once: true, threshold: 0.2 });
   return (
-    <section aria-label="Finly" className="border-y border-gray-200/80 bg-gray-50/60 dark:border-white/10 dark:bg-white/[0.03]">
+    <section aria-label="Kumbi" className="border-y border-gray-200/80 bg-gray-50/60 dark:border-white/10 dark:bg-white/[0.03]">
       <div ref={ref} className="mx-auto grid max-w-6xl grid-cols-2 gap-x-6 gap-y-10 px-4 py-12 sm:px-6 md:grid-cols-4">
         {t.home.stats.map((stat, index) => (
           <Stat key={stat.label} {...stat} start={inView} delay={index * 150} />

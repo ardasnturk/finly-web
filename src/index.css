@@ -5,8 +5,8 @@
 @theme {
   --font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", "Hiragino Sans",
     "PingFang SC", "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
-  --color-brand: #6366f1;
-  --color-brand-dark: #4f46e5;
+  --color-brand: #cf2f08;
+  --color-brand-dark: #a62405;
   --color-income: #10b981;
   --color-expense: #ef4444;
   --color-savings: #8b5cf6;

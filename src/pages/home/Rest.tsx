@@ -20,7 +20,7 @@ export function More() {
           {m.items.map((item, index) => (
             <Reveal key={item.title} delay={(index % 4) * 80}>
               <article className="group h-full rounded-3xl border border-gray-200/80 bg-white p-6 transition duration-300 hover:-translate-y-1 hover:border-brand/40 hover:shadow-lg dark:border-white/10 dark:bg-white/[0.04]">
-                <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-brand/10 text-brand transition duration-300 group-hover:scale-110 group-hover:bg-brand group-hover:text-white dark:bg-brand/20 dark:text-indigo-300">
+                <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-brand/10 text-brand transition duration-300 group-hover:scale-110 group-hover:bg-brand group-hover:text-white dark:bg-brand/20 dark:text-orange-300">
                   <Icon name={MORE_ICONS[index] ?? "check"} />
                 </span>
                 <h3 className="mt-5 font-semibold">{item.title}</h3>
@@ -66,7 +66,7 @@ export function Watch() {
           <ul className="mt-8 space-y-3">
             {w.points.map((point, index) => (
               <Reveal as="li" key={point} delay={index * 90} className="flex items-start gap-3">
-                <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-brand/15 text-brand dark:text-indigo-300">
+                <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-brand/15 text-brand dark:text-orange-300">
                   <Icon name="check" className="h-4 w-4" />
                 </span>
                 <span className="text-gray-700 dark:text-gray-200">{point}</span>
@@ -121,7 +121,7 @@ export function Privacy() {
   );
 }
 
-/** iPhone at the center, your iCloud linked, Finly's servers crossed out. */
+/** iPhone at the center, your iCloud linked, Kumbi's servers crossed out. */
 function PrivacyDiagram() {
   const { t } = useLanguage();
   const p = t.home.privacy;
@@ -144,7 +144,7 @@ function PrivacyDiagram() {
         </span>
         <span className="whitespace-nowrap rounded-full bg-white/90 px-2.5 py-0.5 text-xs font-medium shadow-sm dark:bg-gray-900/90">{p.diagramCloud}</span>
       </div>
-      {/* Bottom right: no Finly servers */}
+      {/* Bottom right: no Kumbi servers */}
       <div className="absolute bottom-[4%] right-[2%] flex flex-col items-center gap-1.5">
         <span className="relative flex h-12 w-12 items-center justify-center rounded-2xl bg-white text-gray-400 shadow-lg dark:bg-gray-900">
           <Icon name="server" />
@@ -190,9 +190,9 @@ export function Pro() {
             </div>
           </Reveal>
           <Reveal variant="right" delay={120}>
-            <div className="relative h-full overflow-hidden rounded-[2rem] bg-gradient-to-br from-brand via-indigo-600 to-savings p-8 text-white shadow-2xl shadow-brand/30">
+            <div className="relative h-full overflow-hidden rounded-[2rem] bg-gradient-to-br from-brand via-[#c62d08] to-[#8a1f05] p-8 text-white shadow-2xl shadow-brand/30">
               <div aria-hidden="true" className="animate-blob absolute -right-20 -top-20 h-56 w-56 rounded-full bg-white/15 blur-2xl" />
-              <div aria-hidden="true" className="animate-blob absolute -bottom-24 -left-10 h-56 w-56 rounded-full bg-fuchsia-400/30 blur-2xl [animation-delay:-8s]" />
+              <div aria-hidden="true" className="animate-blob absolute -bottom-24 -left-10 h-56 w-56 rounded-full bg-orange-400/30 blur-2xl [animation-delay:-8s]" />
               <h3 className="relative flex items-center gap-2 text-xl font-bold">
                 <Icon name="sparkles" className="h-5 w-5" />
                 {p.proTitle}
@@ -200,7 +200,7 @@ export function Pro() {
               <ul className="relative mt-6 space-y-3">
                 {p.proItems.map((item) => (
                   <li key={item} className="flex items-start gap-3">
-                    <Icon name="check" className="mt-0.5 h-5 w-5 shrink-0 text-indigo-100" />
+                    <Icon name="check" className="mt-0.5 h-5 w-5 shrink-0 text-orange-100" />
                     {item}
                   </li>
                 ))}
@@ -262,12 +262,12 @@ export function CallToAction() {
   return (
     <section className="px-4 pb-24 sm:px-6">
       <Reveal variant="scale">
-        <div className="relative mx-auto flex max-w-5xl flex-col items-center gap-6 overflow-hidden rounded-[2.5rem] bg-gradient-to-br from-brand via-indigo-600 to-savings px-6 py-16 text-center text-white shadow-2xl shadow-brand/30">
+        <div className="relative mx-auto flex max-w-5xl flex-col items-center gap-6 overflow-hidden rounded-[2.5rem] bg-gradient-to-br from-brand via-[#c62d08] to-[#8a1f05] px-6 py-16 text-center text-white shadow-2xl shadow-brand/30">
           <div aria-hidden="true" className="animate-blob absolute -left-16 -top-16 h-64 w-64 rounded-full bg-white/15 blur-2xl" />
-          <div aria-hidden="true" className="animate-blob absolute -bottom-20 -right-10 h-64 w-64 rounded-full bg-fuchsia-400/30 blur-2xl [animation-delay:-7s]" />
+          <div aria-hidden="true" className="animate-blob absolute -bottom-20 -right-10 h-64 w-64 rounded-full bg-orange-400/30 blur-2xl [animation-delay:-7s]" />
           <img src="/assets/icon.png" alt="" className="animate-float relative h-20 w-20 rounded-[1.4rem] shadow-xl" />
           <h2 className="relative text-3xl font-bold tracking-tight text-balance sm:text-4xl">{c.title}</h2>
-          <p className="relative max-w-xl text-lg text-indigo-100">{c.text}</p>
+          <p className="relative max-w-xl text-lg text-orange-100">{c.text}</p>
           <div className="relative">
             <AppStoreButton inverted />
           </div>

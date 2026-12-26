@@ -92,7 +92,7 @@ export function AddShowcase() {
                   <div key={tab.id} aria-hidden={!selected}
                     className={`col-start-1 row-start-1 transition-all duration-500 ease-out ${selected ? "translate-y-0 opacity-100" : "pointer-events-none translate-y-4 opacity-0"}`}>
                     <div className="flex items-center gap-3">
-                      <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-brand/10 text-brand dark:bg-brand/20 dark:text-indigo-300">
+                      <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-brand/10 text-brand dark:bg-brand/20 dark:text-orange-300">
                         <Icon name={tab.icon} />
                       </span>
                       {content.pro && <ProBadge label={t.home.pro.badge} />}
@@ -196,7 +196,7 @@ function QuickAddOverlay({ active }: { active: boolean }) {
   const done = count >= text.length;
   return (
     <div aria-hidden="true">
-      <div className="absolute left-[3.6%] right-[3.6%] top-[19.2%] flex h-[4.8%] items-center gap-[2.5%] rounded-full bg-white px-[4%] text-[0.82rem] text-gray-950 shadow-[0_0_0_2px_rgba(99,102,241,0.35)]">
+      <div className="absolute left-[4.2%] right-[4.2%] top-[52.2%] flex h-[4.8%] items-center gap-[2.5%] rounded-full bg-ios-card-dark px-[4%] text-[0.82rem] text-white shadow-[0_0_0_2px_rgba(207,47,8,0.35)]">
         <Icon name="bolt" className="h-3.5 w-3.5 shrink-0 fill-brand text-brand" />
         <span className="truncate">{text.slice(0, count)}</span>
         <span className="caret -ml-1" />
@@ -204,7 +204,7 @@ function QuickAddOverlay({ active }: { active: boolean }) {
           <Icon name="arrowRight" className="h-3 w-3 -rotate-90" />
         </span>
       </div>
-      <div className={`absolute left-[5%] right-[5%] top-[25.2%] flex items-center justify-between rounded-xl bg-ios-bg/95 px-2 py-1 text-[0.72rem] text-gray-950 transition duration-500 ${done ? "translate-y-0 opacity-100" : "-translate-y-2 opacity-0"}`}>
+      <div className={`absolute inset-x-0 top-[57.4%] flex h-[5.6%] items-center justify-between bg-black px-[6%] text-[0.72rem] text-white transition duration-500 ${done ? "translate-y-0 opacity-100" : "-translate-y-2 opacity-0"}`}>
         <span className="font-medium">☕️ {t.home.add.quickCategory}</span>
         <span className="font-semibold text-expense">{t.home.add.quickAmount}</span>
       </div>
@@ -284,7 +284,7 @@ function ShortcutsMock({ active }: { active: boolean }) {
   const show = active || reduced;
   const date = new Intl.DateTimeFormat(HTML_LOCALE[language], { weekday: "long", day: "numeric", month: "long" }).format(new Date(2026, 10, 12));
   return (
-    <div className="relative flex h-full flex-col bg-gradient-to-b from-indigo-500 via-violet-500 to-fuchsia-500 px-4 pt-[16%] text-white">
+    <div className="relative flex h-full flex-col bg-gradient-to-b from-[#e0451c] via-[#c62d08] to-[#8a1f05] px-4 pt-[16%] text-white">
       <p className="text-center text-[0.8rem] font-semibold opacity-80">{date}</p>
       <p className="text-center text-[3.4rem] font-bold leading-none tracking-tight">9:41</p>
       <div className="mt-5 grid grid-cols-2 gap-2.5">
@@ -308,7 +308,7 @@ function ShortcutsMock({ active }: { active: boolean }) {
           </div>
         </Staggered>
         <div className="flex justify-center pt-2">
-          <span className={`h-12 w-12 rounded-full bg-[conic-gradient(from_0deg,#22d3ee,#6366f1,#ec4899,#f59e0b,#22d3ee)] blur-[1px] transition duration-700 ${show ? "scale-100 opacity-100" : "scale-75 opacity-60"}`} />
+          <span className={`h-12 w-12 rounded-full bg-[conic-gradient(from_0deg,#22d3ee,#cf2f08,#ec4899,#f59e0b,#22d3ee)] blur-[1px] transition duration-700 ${show ? "scale-100 opacity-100" : "scale-75 opacity-60"}`} />
         </div>
       </div>
     </div>

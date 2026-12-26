@@ -14,9 +14,9 @@ function Content({ page }: { page: Page }) {
   useEffect(() => {
     const titles: Record<Page, string> = {
       home: t.meta.title,
-      privacy: `${t.legal.privacyTitle} – Finly`,
-      terms: `${t.legal.termsTitle} – Finly`,
-      support: `${t.support.title} – Finly`,
+      privacy: `${t.legal.privacyTitle} – Kumbi`,
+      terms: `${t.legal.termsTitle} – Kumbi`,
+      support: `${t.support.title} – Kumbi`,
     };
     document.title = titles[page];
     document.querySelector('meta[name="description"]')?.setAttribute("content", t.meta.description);

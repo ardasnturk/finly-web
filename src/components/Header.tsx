@@ -52,7 +52,7 @@ export function Header() {
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-3 px-4 sm:px-6">
         <a href="/" className="flex shrink-0 items-center gap-2.5" onClick={() => setOpen(false)}>
           <img src="/assets/icon.png" alt="" width={32} height={32} className="h-8 w-8 rounded-[0.6rem] shadow-sm" />
-          <span className="text-lg font-bold tracking-tight">Finly</span>
+          <span className="text-lg font-bold tracking-tight">Kumbi</span>
         </a>
         <nav className="hidden items-center gap-6 text-sm font-medium text-gray-600 lg:flex dark:text-gray-300">
           {links.map((link) => (
@@ -87,7 +87,7 @@ export function Header() {
           {t.nav.download}
         </a>
       </div>
-      <div aria-hidden="true" ref={progress} className="scroll-progress absolute inset-x-0 bottom-[-1px] h-0.5 bg-gradient-to-r from-brand via-savings to-income" />
+      <div aria-hidden="true" ref={progress} className="scroll-progress absolute inset-x-0 bottom-[-1px] h-0.5 bg-gradient-to-r from-brand via-[#f86b48] to-warning" />
     </header>
   );
 }

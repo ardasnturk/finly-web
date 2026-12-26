@@ -13,7 +13,7 @@ export function SectionHeading({ eyebrow, title, text, align = "center", dark = 
   return (
     <Reveal className={`max-w-2xl ${alignment}`}>
       {eyebrow && (
-        <p className={`text-sm font-semibold uppercase tracking-[0.14em] ${dark ? "text-indigo-300" : "text-brand dark:text-indigo-300"}`}>{eyebrow}</p>
+        <p className={`text-sm font-semibold uppercase tracking-[0.14em] ${dark ? "text-orange-300" : "text-brand dark:text-orange-300"}`}>{eyebrow}</p>
       )}
       <h2 className="mt-3 text-3xl font-bold tracking-tight text-balance sm:text-4xl lg:text-5xl">{title}</h2>
       {text && <p className={`mt-5 text-lg text-pretty ${dark ? "text-gray-300" : "text-gray-600 dark:text-gray-400"}`}>{text}</p>}
@@ -23,7 +23,7 @@ export function SectionHeading({ eyebrow, title, text, align = "center", dark = 
 
 export function ProBadge({ label = "Pro", className = "" }: { label?: string; className?: string }) {
   return (
-    <span className={`inline-flex items-center rounded-full bg-gradient-to-r from-brand to-savings px-2 py-0.5 text-[0.68rem] font-bold uppercase tracking-wider text-white ${className}`}>
+    <span className={`inline-flex items-center rounded-full bg-gradient-to-r from-brand to-[#a62405] px-2 py-0.5 text-[0.68rem] font-bold uppercase tracking-wider text-white ${className}`}>
       {label}
     </span>
   );

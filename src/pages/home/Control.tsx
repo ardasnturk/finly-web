@@ -42,7 +42,7 @@ function Tile({ icon, title, text, pro, children, className = "" }: {
   return (
     <article className={`flex h-full flex-col overflow-hidden rounded-[2rem] border border-gray-200/80 bg-white p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl sm:p-7 dark:border-white/10 dark:bg-white/[0.04] ${className}`}>
       <div className="flex items-center gap-3">
-        <span className="flex h-10 w-10 items-center justify-center rounded-2xl bg-brand/10 text-brand dark:bg-brand/20 dark:text-indigo-300">
+        <span className="flex h-10 w-10 items-center justify-center rounded-2xl bg-brand/10 text-brand dark:bg-brand/20 dark:text-orange-300">
           <Icon name={icon} className="h-5 w-5" />
         </span>
         {pro && <ProBadge label={t.home.pro.badge} />}
@@ -88,7 +88,7 @@ function Limits() {
         <div className={`rounded-2xl bg-gray-50 p-3.5 shadow-lg ring-1 ring-black/5 transition-all duration-700 ease-[cubic-bezier(.34,1.4,.5,1)] sm:w-64 dark:bg-gray-900 dark:ring-white/10 ${inView ? "translate-y-0 opacity-100 delay-[1400ms]" : "translate-y-6 opacity-0"}`}>
           <div className="flex items-center gap-2 text-xs text-gray-500 dark:text-gray-400">
             <img src="/assets/icon.png" alt="" className="h-4 w-4 rounded-[0.3rem]" />
-            <span className="font-semibold tracking-wide">FINLY</span>
+            <span className="font-semibold tracking-wide">KUMBI</span>
           </div>
           <p className="mt-1.5 text-sm font-semibold">⚠️ {l.alertTitle}</p>
           <p className="text-sm text-gray-600 dark:text-gray-300">{l.alertBody}</p>
@@ -104,10 +104,10 @@ function Forecast() {
   const [ref, inView] = useInView<HTMLDivElement>({ once: true, threshold: 0.3 });
   return (
     <Tile icon="calendar" title={f.title} text={f.text} pro>
-      <div ref={ref} className="rounded-2xl bg-gradient-to-br from-brand to-savings p-5 text-white">
-        <p className="text-sm text-indigo-100">{f.label}</p>
+      <div ref={ref} className="rounded-2xl bg-gradient-to-br from-brand to-[#8a1f05] p-5 text-white">
+        <p className="text-sm text-orange-100">{f.label}</p>
         <p className="mt-1 text-4xl font-extrabold tracking-tight tabular-nums">{f.amount}</p>
-        <p className="text-sm text-indigo-100">{f.note}</p>
+        <p className="text-sm text-orange-100">{f.note}</p>
         <svg viewBox="0 0 200 60" className="mt-3 h-14 w-full" aria-hidden="true">
           <path d="M0 50 L30 44 L60 46 L90 34 L120 30" fill="none" stroke="white" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"
             pathLength={1} strokeDasharray="1" strokeDashoffset={inView ? 0 : 1} className="transition-[stroke-dashoffset] duration-[1200ms] ease-out" />
@@ -142,9 +142,9 @@ function Reports() {
               style={{ height: inView ? `${height}%` : "4%", transitionDelay: `${index * 70}ms` }} />
           ))}
         </div>
-        <div className="mt-4 rounded-xl bg-gradient-to-r from-brand/40 via-fuchsia-400/40 to-warning/40 p-[1.5px]">
+        <div className="mt-4 rounded-xl bg-gradient-to-r from-brand/40 via-orange-400/40 to-warning/40 p-[1.5px]">
           <div className="rounded-[0.65rem] bg-white p-3 dark:bg-gray-900">
-            <p className="flex items-center gap-1.5 text-xs font-semibold text-brand dark:text-indigo-300">
+            <p className="flex items-center gap-1.5 text-xs font-semibold text-brand dark:text-orange-300">
               <Icon name="sparkles" className="h-3.5 w-3.5" />{r.aiLabel}
             </p>
             <p className="mt-1 text-sm text-gray-700 dark:text-gray-300">{r.aiText}</p>

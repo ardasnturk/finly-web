@@ -5,7 +5,7 @@ import { useLanguage } from "../i18n";
 /** An iPhone-shaped frame. Holds a screenshot or an HTML mock of a screen. */
 export function PhoneFrame({ children, className = "" }: { children: ReactNode; className?: string }) {
   return (
-    <div className={`relative rounded-[3rem] bg-gray-950 p-[0.55rem] shadow-2xl shadow-indigo-950/25 ring-1 ring-black/10 dark:shadow-black/60 dark:ring-white/15 ${className}`}>
+    <div className={`relative rounded-[3rem] bg-gray-950 p-[0.55rem] shadow-2xl shadow-black/25 ring-1 ring-black/10 dark:shadow-black/60 dark:ring-white/15 ${className}`}>
       <div className="relative aspect-[1206/2622] w-full overflow-hidden rounded-[2.5rem] bg-ios-bg dark:bg-black">
         {children}
         <div aria-hidden="true" className="pointer-events-none absolute left-1/2 top-[1.4%] h-[3.6%] w-[31%] -translate-x-1/2 rounded-full bg-black" />
