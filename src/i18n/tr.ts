@@ -28,7 +28,7 @@ export const tr: BaseDictionary = {
     rights: "Tüm hakları saklıdır.",
   },
   legal: {
-    updated: "Son güncelleme: 26 Aralık 2026",
+    updated: "Son güncelleme: 29 Aralık 2026",
     back: "Ana sayfaya dön",
     privacyTitle: "Gizlilik Politikası",
     privacyIntro:
@@ -43,7 +43,7 @@ export const tr: BaseDictionary = {
       { title: "7. Cihaz üzerinde zekâ", paragraphs: ["Fiş tanıma, asistan ve kategori önerileri Apple'ın cihaz üzerinde çalışan çerçevelerini kullanır. Verilerin bize veya üçüncü taraf yapay zekâ hizmetlerine gönderilmez.", "Yapıştırdığın, paylaştığın veya bir Kestirmeler otomasyonuyla ilettiğin banka mesajları ve içe aktardığın ekstreler (PDF, CSV, ekran görüntüsü) cihazında okunur. İçerikleri hiçbir zaman yüklenmez."] },
       { title: "8. Satın almalar", paragraphs: ["Abonelikler ve satın almalar Apple tarafından işlenir. Adını, ödeme bilgilerini veya Apple Hesabı bilgilerini almayız; uygulama yalnızca hangi planın etkin olduğunu öğrenir."] },
       { title: "9. Yedekler ve dışa aktarma", paragraphs: ["Yedek ve dışa aktarma dosyaları cihazında oluşturulur ve yalnızca senin seçtiğin yere kaydedilir veya paylaşılır. Parola korumalı yedekler AES-256-GCM ile şifrelenir; unutulan bir parolayı kurtaramayız."] },
-      { title: "10. Çocuklar", paragraphs: ["Kumbi 13 yaşından küçük çocuklara yönelik değildir ve onlardan — ya da başka herhangi birinden — bilerek veri toplamaz."] },
+      { title: "10. Çocuklar", paragraphs: ["Kumbi 13 yaşından küçük çocuklara yönelik değildir ve onlardan — ya da başka herhangi birinden — bilerek veri toplamaz.", "3.2 sürümünden itibaren: Bir yasa gerektirdiğinde Kumbi, Apple’dan yaş grubunu ister (13 yaş altı, 13–15, 16–17 veya 18 ve üzeri); doğum tarihini asla istemez. Bu bilgi yalnızca cihazında saklanır, iCloud’a veya yedeklere girmez ve kimseyle paylaşılmaz. Yanıt gelene kadar kullanım istatistikleri ve satın almaların Apple Ads ile ilişkilendirilmesi kapalı kalır; 18 yaş altında hiç açılmaz, 13 yaş altında banka logoları da istenmez."] },
       { title: "11. Değişiklikler ve iletişim", paragraphs: ["Bu politika değişirse bu sayfayı ve yukarıdaki tarihi güncelleriz. Soruların için support@ardasnturk.com adresine yaz."] },
     ],
     termsTitle: "Kullanım Koşulları",

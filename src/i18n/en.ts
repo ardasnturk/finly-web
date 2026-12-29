@@ -28,7 +28,7 @@ export const en: BaseDictionary = {
     rights: "All rights reserved.",
   },
   legal: {
-    updated: "Last updated: December 26, 2026",
+    updated: "Last updated: December 29, 2026",
     back: "Back to home",
     privacyTitle: "Privacy Policy",
     privacyIntro:
@@ -43,7 +43,7 @@ export const en: BaseDictionary = {
       { title: "7. On-device intelligence", paragraphs: ["Receipt recognition, the assistant and category suggestions use Apple's on-device frameworks. Your data is not sent to us or to third-party AI services.", "Bank messages you paste, share or pass from a Shortcuts automation, and statements you import (PDF, CSV, screenshots), are read on your device. Their contents are never uploaded."] },
       { title: "8. Purchases", paragraphs: ["Subscriptions and purchases are processed by Apple. We do not receive your name, payment details or Apple Account information; the app only learns which plan is active."] },
       { title: "9. Backups and export", paragraphs: ["Backup and export files are created on your device and saved or shared only where you choose. Password-protected backups are encrypted with AES-256-GCM; we cannot recover a forgotten password."] },
-      { title: "10. Children", paragraphs: ["Kumbi is not directed at children under 13 and does not knowingly collect any data from them — or from anyone else."] },
+      { title: "10. Children", paragraphs: ["Kumbi is not directed at children under 13 and does not knowingly collect any data from them — or from anyone else.", "From version 3.2: where a law requires it, Kumbi asks Apple for your age group (under 13, 13–15, 16–17, or 18 and over), never your date of birth. It is stored only on your device, not in iCloud or backups, and is not shared with anyone. Until the answer arrives, usage statistics and the attribution of purchases to Apple Ads stay off; under 18 they stay off for good, and under 13 no bank logos are requested either."] },
       { title: "11. Changes and contact", paragraphs: ["If this policy changes, we will update this page and the date above. Questions? Write to support@ardasnturk.com."] },
     ],
     termsTitle: "Terms of Use",

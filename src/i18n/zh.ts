@@ -28,7 +28,7 @@ export const zh: BaseDictionary = {
     rights: "保留所有权利。",
   },
   legal: {
-    updated: "最后更新：2026 年 12 月 26 日",
+    updated: "最后更新：2026 年 12 月 29 日",
     back: "返回首页",
     privacyTitle: "隐私政策",
     privacyIntro: "本政策说明由 Arda Sentürk 开发的 iPhone 和 Apple Watch 应用 Kumbi（原名 Finly，以下简称“Kumbi”或“本应用”）如何处理你的信息。简而言之：Kumbi 不收集你的个人数据。",
@@ -42,7 +42,7 @@ export const zh: BaseDictionary = {
       { title: "7. 设备端智能", paragraphs: ["小票识别、助手和类别建议均使用 Apple 的设备端框架。你的数据不会发送给我们或第三方 AI 服务。", "你粘贴、分享或通过快捷指令自动化传入的银行短信，以及导入的账单（PDF、CSV、截图），都在设备上读取，其内容绝不会上传。"] },
       { title: "8. 购买", paragraphs: ["订阅和购买由 Apple 处理。我们不会收到你的姓名、付款信息或 Apple 账户信息；本应用只知道当前有效的方案。"] },
       { title: "9. 备份与导出", paragraphs: ["备份和导出文件在你的设备上创建，只会保存或分享到你选择的位置。密码保护的备份使用 AES-256-GCM 加密；我们无法找回遗忘的密码。"] },
-      { title: "10. 儿童", paragraphs: ["Kumbi 不面向 13 岁以下儿童，也不会有意收集他们——或任何其他人——的数据。"] },
+      { title: "10. 儿童", paragraphs: ["Kumbi 不面向 13 岁以下儿童，也不会有意收集他们——或任何其他人——的数据。", "自 3.2 版起：在法律要求的情况下，Kumbi 会向 Apple 请求你的年龄段（13 岁以下、13–15 岁、16–17 岁或 18 岁及以上），绝不请求出生日期。该信息仅保存在你的设备上，不会进入 iCloud 或备份，也不会与任何人共享。在收到答复之前，使用统计以及将购买归因于 Apple Ads 的功能保持关闭；未满 18 岁时始终关闭，未满 13 岁时也不会请求银行标志。"] },
       { title: "11. 变更与联系方式", paragraphs: ["如本政策发生变更，我们会更新本页面及上方日期。如有疑问，请发邮件至 support@ardasnturk.com。"] },
     ],
     termsTitle: "使用条款",

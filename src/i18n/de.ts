@@ -28,7 +28,7 @@ export const de: BaseDictionary = {
     rights: "Alle Rechte vorbehalten.",
   },
   legal: {
-    updated: "Zuletzt aktualisiert: 26. Dezember 2026",
+    updated: "Zuletzt aktualisiert: 29. Dezember 2026",
     back: "Zur Startseite",
     privacyTitle: "Datenschutzerklärung",
     privacyIntro:
@@ -43,7 +43,7 @@ export const de: BaseDictionary = {
       { title: "7. Intelligenz auf dem Gerät", paragraphs: ["Belegerkennung, Assistent und Kategorievorschläge nutzen Apples Frameworks auf dem Gerät. Deine Daten werden weder an uns noch an KI-Dienste Dritter gesendet.", "Banknachrichten, die du einfügst, teilst oder per Kurzbefehl-Automation übergibst, und importierte Kontoauszüge (PDF, CSV, Screenshots) werden auf deinem Gerät gelesen. Ihr Inhalt wird nie hochgeladen."] },
       { title: "8. Käufe", paragraphs: ["Abos und Käufe werden von Apple abgewickelt. Wir erhalten weder deinen Namen noch Zahlungsdaten oder Informationen zu deinem Apple Account; die App erfährt nur, welcher Plan aktiv ist."] },
       { title: "9. Backups und Export", paragraphs: ["Backup- und Exportdateien werden auf deinem Gerät erstellt und nur dort gespeichert oder geteilt, wo du es wählst. Passwortgeschützte Backups sind mit AES-256-GCM verschlüsselt; ein vergessenes Passwort können wir nicht wiederherstellen."] },
-      { title: "10. Kinder", paragraphs: ["Kumbi richtet sich nicht an Kinder unter 13 Jahren und erhebt wissentlich keine Daten von ihnen – oder von irgendjemand anderem."] },
+      { title: "10. Kinder", paragraphs: ["Kumbi richtet sich nicht an Kinder unter 13 Jahren und erhebt wissentlich keine Daten von ihnen – oder von irgendjemand anderem.", "Ab Version 3.2: Wo ein Gesetz es verlangt, fragt Kumbi bei Apple deine Altersgruppe ab (unter 13, 13–15, 16–17 oder ab 18), nie dein Geburtsdatum. Sie wird nur auf deinem Gerät gespeichert, nicht in iCloud oder Backups, und an niemanden weitergegeben. Bis die Antwort da ist, bleiben Nutzungsstatistiken und die Zuordnung von Käufen zu Apple Ads aus; unter 18 bleiben sie dauerhaft aus, und unter 13 werden auch keine Banklogos abgerufen."] },
       { title: "11. Änderungen und Kontakt", paragraphs: ["Ändert sich diese Erklärung, aktualisieren wir diese Seite und das obige Datum. Fragen? Schreib an support@ardasnturk.com."] },
     ],
     termsTitle: "Nutzungsbedingungen",

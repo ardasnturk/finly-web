@@ -28,7 +28,7 @@ export const es: BaseDictionary = {
     rights: "Todos los derechos reservados.",
   },
   legal: {
-    updated: "Última actualización: 26 de diciembre de 2026",
+    updated: "Última actualización: 29 de diciembre de 2026",
     back: "Volver al inicio",
     privacyTitle: "Política de privacidad",
     privacyIntro:
@@ -43,7 +43,7 @@ export const es: BaseDictionary = {
       { title: "7. Inteligencia en el dispositivo", paragraphs: ["El reconocimiento de tickets, el asistente y las sugerencias de categoría usan los frameworks de Apple en el dispositivo. Tus datos no se envían ni a nosotros ni a servicios de IA de terceros.", "Los mensajes del banco que pegas, compartes o envías desde una automatización de Atajos, y los extractos que importas (PDF, CSV, capturas), se leen en tu dispositivo. Su contenido nunca se sube."] },
       { title: "8. Compras", paragraphs: ["Apple procesa las suscripciones y compras. No recibimos tu nombre, datos de pago ni información de tu Cuenta de Apple; la app solo sabe qué plan está activo."] },
       { title: "9. Copias de seguridad y exportación", paragraphs: ["Los archivos de copia y exportación se crean en tu dispositivo y solo se guardan o comparten donde tú elijas. Las copias protegidas con contraseña se cifran con AES-256-GCM; no podemos recuperar una contraseña olvidada."] },
-      { title: "10. Menores", paragraphs: ["Kumbi no está dirigida a menores de 13 años y no recopila datos de ellos a sabiendas, ni de nadie más."] },
+      { title: "10. Menores", paragraphs: ["Kumbi no está dirigida a menores de 13 años y no recopila datos de ellos a sabiendas, ni de nadie más.", "Desde la versión 3.2: cuando una ley lo exige, Kumbi pide a Apple tu grupo de edad (menos de 13, 13–15, 16–17 o 18 y más), nunca tu fecha de nacimiento. Se guarda solo en tu dispositivo, no en iCloud ni en copias de seguridad, y no se comparte con nadie. Hasta que llega la respuesta, las estadísticas de uso y la atribución de compras a Apple Ads permanecen desactivadas; con menos de 18 años siguen siempre desactivadas y con menos de 13 tampoco se piden logotipos de bancos."] },
       { title: "11. Cambios y contacto", paragraphs: ["Si esta política cambia, actualizaremos esta página y la fecha indicada arriba. ¿Preguntas? Escribe a support@ardasnturk.com."] },
     ],
     termsTitle: "Condiciones de uso",

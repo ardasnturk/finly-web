@@ -28,7 +28,7 @@ export const it: BaseDictionary = {
     rights: "Tutti i diritti riservati.",
   },
   legal: {
-    updated: "Ultimo aggiornamento: 26 dicembre 2026",
+    updated: "Ultimo aggiornamento: 29 dicembre 2026",
     back: "Torna alla home",
     privacyTitle: "Informativa sulla privacy",
     privacyIntro:
@@ -43,7 +43,7 @@ export const it: BaseDictionary = {
       { title: "7. Intelligenza sul dispositivo", paragraphs: ["Riconoscimento degli scontrini, assistente e suggerimenti di categoria usano i framework di Apple sul dispositivo. I tuoi dati non vengono inviati a noi né a servizi di IA di terzi.", "I messaggi della banca che incolli, condividi o passi da un'automazione di Comandi Rapidi e gli estratti conto che importi (PDF, CSV, screenshot) vengono letti sul dispositivo. Il loro contenuto non viene mai caricato."] },
       { title: "8. Acquisti", paragraphs: ["Abbonamenti e acquisti sono gestiti da Apple. Non riceviamo il tuo nome, i dati di pagamento o le informazioni dell'Account Apple; l'app sa solo quale piano è attivo."] },
       { title: "9. Backup ed esportazione", paragraphs: ["I file di backup ed esportazione sono creati sul tuo dispositivo e salvati o condivisi solo dove scegli tu. I backup protetti da password sono cifrati con AES-256-GCM; non possiamo recuperare una password dimenticata."] },
-      { title: "10. Minori", paragraphs: ["Kumbi non è rivolta a minori di 13 anni e non raccoglie consapevolmente dati da loro, né da chiunque altro."] },
+      { title: "10. Minori", paragraphs: ["Kumbi non è rivolta a minori di 13 anni e non raccoglie consapevolmente dati da loro, né da chiunque altro.", "Dalla versione 3.2: dove una legge lo richiede, Kumbi chiede ad Apple la tua fascia d’età (meno di 13, 13–15, 16–17 oppure 18 e oltre), mai la data di nascita. È conservata solo sul tuo dispositivo, non in iCloud né nei backup, e non è condivisa con nessuno. Finché non arriva la risposta, le statistiche d’uso e l’attribuzione degli acquisti ad Apple Ads restano disattivate; sotto i 18 anni restano sempre disattivate e sotto i 13 non vengono richiesti nemmeno i loghi delle banche."] },
       { title: "11. Modifiche e contatti", paragraphs: ["Se questa informativa cambia, aggiorneremo questa pagina e la data indicata sopra. Domande? Scrivi a support@ardasnturk.com."] },
     ],
     termsTitle: "Condizioni d'uso",
